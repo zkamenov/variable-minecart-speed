@@ -1,0 +1,9 @@
+name: VariableMinecartSpeed
+version: 1.3.4
+main: com.mcpapermods.variablespeed.VariableMinecartSpeedPlugin
+api-version: '26.3'
+description: Changes minecart max speed on copper, gold, and iron track supports.
+commands:
+  cartinfo:
+    description: Show a nearby minecart's configured cap, velocity, and measured travel speed.
+    usage: /cartinfo
